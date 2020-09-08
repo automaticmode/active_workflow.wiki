@@ -41,7 +41,7 @@ docker-compose down
 
 ### Running Locally Without Docker
 
-To run ActiveWorkflow locally without Docker you would effectively follow very similar steps to running it locally for development. Thus, please see [Development](https://github.com/automaticmode/active_workflow/blob/master/README.md#development) for more information.
+To run ActiveWorkflow locally without Docker you would effectively follow very similar steps to running it locally for development. Thus, please see [Development](https://github.com/automaticmode/active_workflow/wiki/Development) for more information.
 
 ## Using ActiveWorkflow
 
