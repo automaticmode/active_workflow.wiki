@@ -1,1 +1,1 @@
-[Home](https://github.com/automaticmode/active_workflow/wiki) | [Getting Started](https://github.com/automaticmode/active_workflow/wiki/Getting-Started)
+[Home](https://github.com/automaticmode/active_workflow/wiki) | [Getting Started](https://github.com/automaticmode/active_workflow/wiki/Getting-Started) | [The Basics](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow) | [List of Built In Agents](https://github.com/automaticmode/active_workflow/wiki/List-of-Built-In-Agents)
