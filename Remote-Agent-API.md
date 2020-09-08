@@ -287,7 +287,7 @@ Where:
 - `messages`: optional, an array of message payloads; each payload must be an
   object. In the example there are two messages emitted.
 
-## Example
+## Example Agent
 
 You can take a look at an example remote agent written in Python
 [here](https://github.com/automaticmode/aw_python_sample_agent).
