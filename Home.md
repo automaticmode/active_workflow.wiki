@@ -2,4 +2,5 @@ ActiveWorkflow is an intelligent process and workflow automation platform that u
 
 For more information you might find the following pages helpful:
 
-[How to Create Your Own Custom Agents - Remote Agent API](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API)
+  - [How to Create Your Own Custom Agents - Remote Agent API](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API)
+  - [Example Custom Agent (in Python)](https://github.com/automaticmode/aw_python_sample_agent)
