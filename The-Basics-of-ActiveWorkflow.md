@@ -53,4 +53,4 @@ also be exported and imported, so you can share automation solutions as a unit.
      srcset="https://github.com/automaticmode/active_workflow/blob/master/media/workflow_diagram_screenshot%402x.png"
      alt="ActiveWorkflow workflow diagram" />
 
-It is important to understand that workflows are similar to labels or tags. One or more agents can be associated with one or more workflows but are not exclusive to the workflow(s) they are associated with. While this may seem strange at first, it is one of the best features of ActiveWorkflow as it allows agents to participate in multiple workflows and to act as links between them.
+It is important to understand that workflows are similar to labels or tags. One or more agents can be associated with one or more workflows but are not exclusive to the workflow(s) they are associated with. While this may seem strange at first, it is a powerful feature of ActiveWorkflow as it allows agents to participate in multiple workflows and to act as links between them.
