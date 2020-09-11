@@ -55,17 +55,18 @@ Tests can be run with `make test`.
 
 ### Running Locally with Docker
 
-You can test ActiveWorkflow using docker locally. Run it (with a PostgreSQL database in a separate container):
+You can test ActiveWorkflow using docker locally. To build docker image from the source
+code and run it (with a PostgreSQL database in a separate container):
 
 ```sh
-docker-compose up
+docker-compose -f docker/docker-compose.local.yml up
 ```
 
 This starts a ActiveWorkflow instance accessible at `http://localhost:3000` with default login "admin" and password
-"password".
+"password". This builds docker
 
 You can stop the containers with:
 
 ```sh
-docker-compose down
+docker-compose -f docker/docker-compose.local.yml down
 ```
