@@ -63,4 +63,6 @@ To create a workflow you simply use the web interface (the "New Workflow" button
 
 In the near future you'll also be able to programmatically create workflows via the REST API.
 
+---
+
 Next: [The Basics of ActiveWorkflow](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow)
