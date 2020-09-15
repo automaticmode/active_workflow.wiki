@@ -7,5 +7,5 @@ For more information you will hopefully find the following pages helpful:
   - [List of Built-In Agents](https://github.com/automaticmode/active_workflow/wiki/List-of-Built-In-Agents)
   - [The Remote Agent API - How to Create Your Own Custom Agents](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API)
   - [Example Custom Agent (in Python)](https://github.com/automaticmode/aw_python_sample_agent)
-  - [How to Query and Control Your Agents and Workflows Programmatically - The REST API](https://github.com/automaticmode/active_workflow/wiki/REST-API)
+  - [The REST API - How to Query and Control Your Agents and Workflows Programmatically](https://github.com/automaticmode/active_workflow/wiki/REST-API)
   - [Deployment](https://github.com/automaticmode/active_workflow/wiki/Deployment)
