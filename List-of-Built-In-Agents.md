@@ -168,3 +168,5 @@ These agents use third party services to provide functionality. They typically r
  	<td>Lets you receive messages and send notifications to Slack.</td>
  </tr>
 </table>
+
+Next: [The Remote Agent API - How to Create Your Own Custom Agents](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API)
