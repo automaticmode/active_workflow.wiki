@@ -169,4 +169,6 @@ These agents use third party services to provide functionality. They typically r
  </tr>
 </table>
 
+---
+
 Next: [The Remote Agent API - How to Create Your Own Custom Agents](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API)
