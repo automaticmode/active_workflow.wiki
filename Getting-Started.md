@@ -62,3 +62,5 @@ There are currently three ways to create agents, listed below in order of ease:
 To create a workflow you simply use the web interface (the "New Workflow" button) to enter a name, description, select an icon for your workflow, and then link to it the agents that participate in it. As we mention in [The Basics of ActiveWorkflow](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow) agents can participate in multiple workflows, and exist independently of them. In that respect a workflow is more like a "tag" or a "label", rather than a "container".
 
 In the near future you'll also be able to programmatically create workflows via the REST API.
+
+Next: [The Basics of ActiveWorkflow](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow)
