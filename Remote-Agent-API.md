@@ -289,5 +289,6 @@ Where:
 
 ## Example Agent
 
-You can take a look at an example remote agent written in Python
-[here](https://github.com/automaticmode/aw_python_sample_agent).
+We have an [example remote agent written in Python](https://github.com/automaticmode/aw_python_sample_agent) which you will hopefully find useful.
+
+Next: [The REST API - How to Query and Control Your Agents and Workflows Programmatically](https://github.com/automaticmode/active_workflow/wiki/REST-API)
