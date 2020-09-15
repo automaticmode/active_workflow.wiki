@@ -291,4 +291,6 @@ Where:
 
 We have an [example remote agent written in Python](https://github.com/automaticmode/aw_python_sample_agent) which you will hopefully find useful.
 
+---
+
 Next: [The REST API - How to Query and Control Your Agents and Workflows Programmatically](https://github.com/automaticmode/active_workflow/wiki/REST-API)
