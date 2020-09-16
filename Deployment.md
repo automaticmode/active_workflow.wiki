@@ -24,7 +24,7 @@ This setup has a PostgreSQL database included.
 
 ## Using Docker
 
-### Create a PostgreSQL Instance
+### Create a PostgreSQL Instance (Optional)
 
 *If you have a PostgreSQL database instance configured and running you can skip this section.*
 
@@ -47,7 +47,7 @@ You can stop the database with:
 docker stop activeworkflow-db
 ```
 
-### Running ActiveWorkflow Using the Official Docker Image
+### Run ActiveWorkflow Using the Official Docker Image
 
 The default ActiveWorkflow instance consists of three containers: web, scheduler and worker.
 You can run ActiveWorkflow using the official docker image with:
