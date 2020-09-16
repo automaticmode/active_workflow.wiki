@@ -154,7 +154,7 @@ ActiveWorkflow tries to follow the best practices of a [12 factor](https://12fac
 - `SMTP_OPENSSL_VERIFY_MODE` - use `peer` for production or `none` for testing.
 
 
-## Building Your Own Docker Image
+## How to Build Your Own Docker Image
 
 You can build your own docker image of ActiveWorkflow by checking out the
 [ActiveWorkflow repository](https://github.com/automaticmode/active_workflow/)
