@@ -24,9 +24,9 @@ This setup has a PostgreSQL database included.
 
 ## Using Docker
 
-### Without Your Own PostgreSQL Instance
+### Create a PostgreSQL Instance
 
-*If you have your own PostgreSQL database instance configured and running you can skip this section.*
+*If you have a PostgreSQL database instance configured and running you can skip this section.*
 
 Start a PostgreSQL database instance using docker:
 
@@ -47,7 +47,7 @@ You can stop the database with:
 docker stop activeworkflow-db
 ```
 
-### With Your Own PostgreSQL Instance
+### Running ActiveWorkflow Using the Official Docker Image
 
 The default ActiveWorkflow instance consists of three containers: web, scheduler and worker.
 You can run ActiveWorkflow using the official docker image with:
@@ -117,7 +117,7 @@ You can stop ActiveWorkflow with:
 docker stop activeworkflow-web activeworkflow-scheduler activewrorkflow-worker
 ```
 
-!Note: For production deployment we strongly recommend to use a web server (like nginx or Apache) to provide an SSL front. The `DISABLE_SSL` variable allows AcitveWorkflow to run without SSL encryption and should be omitted for production.
+!Note: For production deployment we strongly recommend you to use a web server (like nginx or Apache) to provide an SSL front. The `DISABLE_SSL` variable allows AcitveWorkflow to run without SSL encryption and should be omitted for production.
 
 ## Environment
 
