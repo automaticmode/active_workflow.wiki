@@ -16,10 +16,9 @@ An easy way to try out or to start using ActiveWorkflow is by deploying it to [H
 * `SEED_PASSWORD` (which must be at least 8 characters long)
 * `SEED_EMAIL`
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/automaticmode/active_workflow)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/automaticmode/active_workflow&env[SINGLE_DYNO]=1)
 
-Please note that while a free Heroku plan can be used to try out ActiveWorkflow, it wouldn't be sufficient for real use. There is a `SINGLE_DYNO` environment variable, that when set to '1' forces all the processes (web, scheduler, workers) to run in a single dyno. This is fine for demonstration purposes only. For production use you should unset `SINGLE_DYNO` (or set to an empty
-value) and run the web, scheduler and worker dyno separately.
+Please note that while a free Heroku plan can be used to try out ActiveWorkflow, it wouldn't be sufficient for real use. The button above deploys ActiveWorkflow in a single-dyno mode that is good for demonstration or getting-started purposes (it is the only way to run ActiveWorkflow on Heroku's Free plan). For production use you should remove (or set to '0') a `SINGLE_DYNO` environment variable and in addition to the `web` dyno also start `scheduler` and `worker` dynos.
 
 ### Running Locally With Docker
 
