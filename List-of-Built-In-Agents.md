@@ -45,6 +45,10 @@ These are agents that connect your workflows to the outside world. Some of them 
  	<td><strong>IMAP Folder Agent</strong></td>
  	<td>Checks an IMAP server in specified folders and creates messages based on new mails found since the last run.</td>
  </tr>
+ <tr>
+ 	<td><strong>Liquid&nbsp;Output&nbsp;Agent</strong></td>
+ 	<td>Outputs messages through a Liquid template you provide. Use it to create a HTML page, or a JSON feed, or anything else that can be rendered as a string from your stream of ActiveWorkflow data.</td>
+ </tr>
 </table>
 
 ## Workflow and Data Processing Agents
@@ -71,10 +75,6 @@ These are agents that control the workflow and perform common and simple data pr
  <tr>
  	<td><strong>Manual&nbsp;Message&nbsp;Agent</strong></td>
  	<td>It is used to manually create Messages for testing or other purposes.</td>
- </tr>
- <tr>
- 	<td><strong>Liquid&nbsp;Output&nbsp;Agent</strong></td>
- 	<td>Outputs messages through a Liquid template you provide. Use it to create a HTML page, or a JSON feed, or anything else that can be rendered as a string from your stream of ActiveWorkflow data.</td>
  </tr>
  <tr>
  	<td><strong>JavaScript Agent</strong></td>
