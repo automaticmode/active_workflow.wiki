@@ -11,43 +11,43 @@ These are agents that connect your workflows to the outside world. Some of them 
 <table>
  <tr>
  	<td><strong>Webhook&nbsp;Agent</strong></td>
- 	<td>Creates messages by receiving webhooks from any source.</td>
+ 	<td>Creates messages by receiving webhooks from any source. You can use this agent to expose URLs that when called they could trigger one or more workflows.</td>
  </tr>
  <tr>
  	<td><strong>Data&nbsp;Output&nbsp;Agent</strong>
- 	<td>Outputs received messages as either RSS or JSON. Use it to output a public or private stream of ActiveWorkflow data.</td>
+ 	<td>Outputs messages it receives as RSS or JSON feeds. You can use it to create public or private RSS or JSON feeds of ActiveWorkflow data.</td>
  </tr>
  <tr>
  	<td><strong>HTTP&nbsp;Status&nbsp;Agent</strong></td>
- 	<td>Will check a URL and emit the resulting HTTP status code with the time that it waited for a reply. Additionally, it will optionally emit the value of one or more specified headers.</td>
+ 	<td>Checks a given URL and emits the resulting HTTP status code with the time that it waited for a reply. Additionally, it will optionally emit the value of one or more specified headers. A simple example is using this agent to periodically check if a website is online.</td>
  </tr>
   <tr>
  	<td><strong>FTP Site Agent</strong></td>
- 	<td>Checks an FTP site and creates messages based on newly uploaded files in a directory. When receiving messages it creates files on the configured FTP server.</td>
+ 	<td>Checks an FTP site and creates messages based on newly uploaded files in a directory. It can also create files on an FTP server.</td>
  </tr>
   <tr>
  	<td><strong>Website Agent</strong></td>
- 	<td>Scrapes a website, XML document, or JSON feed and creates Messages based on the results.</td>
+ 	<td>Scrapes websites, XML documents, or JSON feeds and can create messages based on the results.</td>
  </tr>
   <tr>
  	<td><strong>RSS Agent</strong></td>
- 	<td>Consumes RSS feeds and emits messages when they change.</td>
+ 	<td>Consumes RSS feeds and can emits messages when they change.</td>
  </tr>
   <tr>
  	<td><strong>Email Agent</strong></td>
- 	<td>Sends any messages it receives via email immediately.</td>
+ 	<td>Sends emails based on messages it receives.</td>
  </tr>
   <tr>
  	<td><strong>Email&nbsp;Digest&nbsp;Agent</strong></td>
- 	<td>Collects any messages sent to it and sends them all via email when scheduled.</td>
+ 	<td>Collects any messages sent to it and sends them all via periodic emails according to schedule.</td>
  </tr>
   <tr>
  	<td><strong>IMAP Folder Agent</strong></td>
- 	<td>Checks an IMAP server in specified folders and creates messages based on new mails found since the last run.</td>
+ 	<td>Checks IMAP servers in specified folders and creates messages based on new mails found since the last run.</td>
  </tr>
  <tr>
  	<td><strong>Liquid&nbsp;Output&nbsp;Agent</strong></td>
- 	<td>Outputs messages through a Liquid template you provide. Use it to create a HTML page, or a JSON feed, or anything else that can be rendered as a string from your stream of ActiveWorkflow data.</td>
+ 	<td>Outputs messages through a Liquid template you provide. You can use it to create HTML pages, JSON feeds, or anything else that can be rendered as a string from your stream of ActiveWorkflow data.</td>
  </tr>
 </table>
 
@@ -58,23 +58,23 @@ These are agents that control the workflow and perform common and simple data pr
 <table>
  <tr>
  	<td><strong>Commander&nbsp;Agent</strong></td>
- 	<td>Gets invoked on schedule or an incoming message, and commands other agents to run, disable, configure, or enable themselves.</td>
+ 	<td>Gets invoked on schedule or via messages and commands other agents to run, enable, disable, or configure themselves.</td>
  </tr>
  <tr>
  	<td><strong>Buffer Agent</strong></td>
- 	<td>Stores received messages and emits copies of them on schedule. Use this as a buffer/queue of messages.</td>
+ 	<td>Stores the messages it receives and emits copies of periodically according to schedule. You can use this as a buffer/queue of messages.</td>
  </tr>
  <tr>
  	<td><strong>Post Agent</strong></td>
- 	<td>Receives messages from other agents (or runs periodically), merges those messages with the Liquid-interpolated contents of payload, and sends the results as POST (or GET) requests to a specified URL.</td>
+ 	<td>Receives messages from other agents (or runs periodically), can merge the messages it receives with Liquid-interpolated payload, and sends the results as POST or GET requests to a specified URL.</td>
  </tr>
  <tr>
  	<td><strong>De-duplication Agent</strong></td>
- 	<td>Receives a stream of messages and re-emits the message if it is not a duplicate.</td>
+ 	<td>Receives a stream of messages and re-emits each message if it is not a duplicate.</td>
  </tr>
  <tr>
  	<td><strong>Manual&nbsp;Message&nbsp;Agent</strong></td>
- 	<td>It is used to manually create Messages for testing or other purposes.</td>
+ 	<td>Can be used to manually create messages for testing or other purposes.</td>
  </tr>
  <tr>
  	<td><strong>JavaScript Agent</strong></td>
@@ -94,11 +94,11 @@ These are agents that control the workflow and perform common and simple data pr
  </tr>
  <tr>
  	<td><strong>Gap Detector Agent</strong></td>
- 	<td>Watches for "holes" or gaps in a stream of incoming Messages and generates "no data alerts".</td>
+ 	<td>Watches for "holes" or gaps in a stream of incoming messages and generates "no data alerts".</td>
  </tr>
  <tr>
  	<td><strong>Read File Agent</strong></td>
- 	<td>Takes messages from File Handling agents, reads the file, and emits the contents as a string.</td>
+ 	<td>Takes messages from File Handling agents, reads the files, and emits the file contents as a string.</td>
  </tr>
  <tr>
  	<td><strong>Trigger Agent</strong></td>
@@ -137,11 +137,11 @@ These agents use third party services to provide functionality. They typically r
  </tr>
  <tr>
  	<td><strong>Human Task Agent</strong></td>
- 	<td>It is used to create Human Intelligence Tasks on Mechanical Turk.</td>
+ 	<td>It is used to create Human Intelligence Tasks on AWS Mechanical Turk.</td>
  </tr>
  <tr>
  	<td><strong>S3Agent</strong></td>
- 	<td>It can watch a bucket for changes or emit a message for every file in that bucket. When receiving messages, it writes the data into a file on S3.</td>
+ 	<td>It can watch a bucket for changes or emit a message for every file in that bucket. When receiving messages it writes the data into a file on S3.</td>
  </tr>
  <tr>
  	<td><strong>Jira Agent</strong></td>
@@ -149,7 +149,7 @@ These agents use third party services to provide functionality. They typically r
  </tr>
  <tr>
  	<td><strong>Twilio Agent</strong></td>
- 	<td>Receives and collects messages, and sends them via text message or calls when scheduled.</td>
+ 	<td>Receives and collects messages, and sends them via text message, or calls when scheduled.</td>
  </tr>
  <tr>
  	<td><strong>Twilio Receive Text Agent</strong></td>
