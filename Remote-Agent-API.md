@@ -42,7 +42,7 @@ REMOTE_AGENT_URL_2=https://otherhost:80/another_agent
 
 ActiveWorkflow talks to an agent using the HTTP protocol and all the contents (both
 requests and responses) are in JSON. Although all communication happens using a
-single endpoint, an agent has to implement and handle three "methods": `register`, `receive`, and `check`.
+single endpoint, an agent has to implement and handle three "methods": [`register`](#the-register-method), [`receive`](#the-receive-method), and [`check`](#the-check-method).
 All requests have the following structure:
 
 ```js
@@ -64,7 +64,7 @@ A response from the agent has the following structure:
 
 Where `result` is a JSON object (key/value pairs).
 
-> ⚠️ Additional fields can be present in the request's JSON object, please
+> ⚠️ Additional fields may be present in the request's JSON object, please
 > only use the ones described in this document. Any additional fields are not
 > guaranteed to exist or to have any fixed meaning.
 
