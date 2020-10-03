@@ -5,9 +5,9 @@ You can create your own custom agents using ActiveWorkflow's Remote Agent API. "
 Table of Contents:
 * [Deployment](#deployment)
 * [Protocol](#protocol)
-* [The `register` method](#register-method)
-* [The `receive` method](#receive-method)
-* [The `check` method](#check-method)
+  * [The `register` method](#register-method)
+  * [The `receive` method](#receive-method)
+  * [The `check` method](#check-method)
 * [Example Agent](#example-agent)
 
 ![Remote Agents diagram](https://raw.githubusercontent.com/automaticmode/active_workflow/master/docs/media/remote-agents-diagram.svg "Remote Agents")
