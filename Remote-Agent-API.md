@@ -1,9 +1,14 @@
 # Remote Agent API - Creating Your Own ActiveWorkflow Agents
 
-You can create your own custom agents using ActiveWorkflow's Remote Agent API. "Remote" in this context means that agents are run in a separate processes from the
-ActiveWorkflow itself. Communication between agents and Active Workflow happens
-via the HTTP protocol. Each agent is an HTTP server and ActiveWorkflow connects to
-it to perform the work.
+You can create your own custom agents using ActiveWorkflow's Remote Agent API. "Remote" in this context means that **agents run in separate processes** from ActiveWorkflow itself. Communication between agents and ActiveWorkflow takes place via HTTP. Each agent is effectively an HTTP server and ActiveWorkflow connects to it to perform the work.
+
+Table of Contents:
+* [Deployment](#deployment)
+* [Protocol](#protocol)
+* [The `register` method](#register-method)
+* [The `receive` method](#receive-method)
+* [The `check` method](#check-method)
+* [Example Agent](#example-agent)
 
 ![Remote Agents diagram](https://raw.githubusercontent.com/automaticmode/active_workflow/master/docs/media/remote-agents-diagram.svg "Remote Agents")
 
