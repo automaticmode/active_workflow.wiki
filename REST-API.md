@@ -1,10 +1,20 @@
 # ActiveWorkflow REST API - How to Query and Control Your Agents and Workflows Programmatically.
 
-ActiveWorkflow provides a REST API to allow you to query and control your agents and workflows programmatically. 
+ActiveWorkflow exposes a REST API that allows you to query and control your agents and workflows programmatically.
 
-All responses returned by ActiveWorkflow's API are in JSON format.
+Currently the API is read-only, which is helpful for implementing dashboards or for getting the results of various workflows and feeding them into other systems. The REST API will be expanded as we go forward. All responses returned by ActiveWorkflow's API are in JSON format.
 
-Currently only a basic read-only API is implemented. Nevertheless, it is still helpful enough for implementing dashboards, or for reading results of computations (messages) and feeding them into existing systems.
+Table of Contents:
+* [Versioning](#versioning)
+* [Authorization](#authorization)
+* [Endpoints](#Endpoints)
+  * [`GET /api/v1/agents`](#get-apiv1agents)
+  * [`GET /api/v1/agents/:agent_id`](#get-apiv1agentsagent_id)
+  * [`GET /api/v1/agents/:agent_id/messages`](#get-apiv1agentsagent_idmessages)
+  * [`GET /api/v1/messages/:message_id`](#get-apiv1messagesmessage_id)
+  * [`GET /api/v1/workflows`](#get-apiv1workflows)
+  * [`GET /workflows/:workflow_id`](#get-workflowsworkflow_id)
+* [Errors](#Errors)
 
 ## Versioning
 
