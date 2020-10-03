@@ -1,6 +1,6 @@
 # Remote Agent API - Creating Your Own ActiveWorkflow Agents
 
-You can create your own custom agents using ActiveWorkflow's Remote Agent API. "Remote" in this context means that **agents run in separate processes** from ActiveWorkflow itself. Communication between agents and ActiveWorkflow takes place via HTTP. Each agent is effectively an HTTP server and ActiveWorkflow connects to it to perform the work.
+You can create your own custom agents using ActiveWorkflow's Remote Agent API. "Remote" in this context means that **agents run in separate processes** from ActiveWorkflow itself. Communication between agents and ActiveWorkflow takes place via HTTP. Each agent is effectively an HTTP server which ActiveWorkflow connects to and interacts with via the protocol described below.
 
 Table of Contents:
 * [Deployment](#deployment)
@@ -17,32 +17,30 @@ Table of Contents:
 The flexibility to implement remote agents using any technology stack you wish also has a cost,
 which is that of deploying and running the agents. Each agent has to expose a single endpoint.
 ActiveWorkflow **will not** restart or interfere with your agents' process (or container)
-in any way. We suggest that you use a supervisor (e.g., systemd) of your choice or functionality
+in any way. We suggest that you use a supervisor (e.g., systemd) of your choice, or functionality
 provided by docker and its orchestration solutions. In the near future we intend to provide some
 guidelines and examples for the most common deployment scenarios, please stay tuned.
 
-To inform ActiveWorkflow about an agent you have to set an
-environment variable pointing to the URL of the agent:
+To inform ActiveWorkflow about an agent you have to set an environment variable pointing to the URL of the agent:
 
 ```sh
 REMOTE_AGENT_URL=https://localhost:4567/agent_path
 ```
 
-You can configure multiple agents by setting multiple environment variables
-with postfix appended to the end of variables' name:
+You can configure multiple agents by setting multiple environment variables with postfixed incremental numbering:
 
 ```sh
 REMOTE_AGENT_URL_2=https://otherhost:80/another_agent
 ```
 
-> ⚠️ Currently there is no authorisation support when connecting to remote
-> agents, please ensure URLs are not publicly accessible!
+> ⚠️ Currently there is no authorisation support when connecting to remote agents, please ensure URLs are not publicly accessible.
 
 ## Protocol
 
 ActiveWorkflow talks to an agent using the HTTP protocol and all the contents (both
 requests and responses) are in JSON. Although all communication happens using a
-single endpoint, an agent has to implement and handle three "methods": [`register`](#the-register-method), [`receive`](#the-receive-method), and [`check`](#the-check-method).
+single endpoint, an agent has to implement and handle three "methods":
+[`register`](#the-register-method), [`receive`](#the-receive-method), and [`check`](#the-check-method).
 All requests have the following structure:
 
 ```js
@@ -54,7 +52,7 @@ All requests have the following structure:
 
 Where `method` is the name of the method, `params` is a JSON object (key/value pairs) that holds all the parameters to the `method` call.
 
-A response from the agent has the following structure:
+A response from the agent should have the following structure:
 
 ```js
 {
@@ -72,8 +70,7 @@ There are three methods an agent has to implement
 
 ### The `register` method
 
-This method is used by ActiveWorkflow to retrieve an agent's metadata.
-It is invoked once, when ActiveWorkflow starts.
+This method is used by ActiveWorkflow to retrieve an agent's metadata. It is invoked once, when ActiveWorkflow starts.
 
 This method doesn't use any parameters.
 
@@ -95,7 +92,7 @@ Example response:
   "result": {
     "name": "MyAgent",
     "display_name": "My Agent",
-    "description": "My *First* Agent",
+    "description": "My First Agent",
     "default_options": { "option": "value" }
   }
 }
@@ -116,11 +113,11 @@ Where:
 
 This is the method that ActiveWorkflow calls when an agent has to process a
 message. The contents of the message are in the `payload` field. Additionally
-ActiveWorkflow submits all the configuration, memory (state) and user
+ActiveWorkflow submits all the configuration, memory (state), and user
 credentials that an agent may need.
 
-> ⚠️ Agents in ActiveWorkflow are state-full entities, but your agent
-> implementation (`receive` and `check` methods) should be completely state-less.
+> ⚠️ Agents in ActiveWorkflow are **state-full entities**, but your agent
+> implementation (`receive` and `check` methods) **should be completely state-less**.
 > All the _necessary_ "state" is passed in as parameters. Your agent
 > implementation should not store any data except in third party systems if that
 > is the intended behaviour of an agent (i.e. an ElasticSearch agent may store
@@ -160,7 +157,7 @@ Where:
 
 - `memory`: the memory (state) of an agent, can be updated by an agent;
 
-- `credentials`: array of user credentials; these are key/value pairs of
+- `credentials`: an array of user credentials; these are key/value pairs of
   strings that the user sets to be used by an agent. Presence of any hard-coded
   credentials should not be expected. Credential data should be only used if
   explicitly configured by the user, like in the example above
@@ -215,13 +212,13 @@ Where:
 The `check` method is very much like the `receive` method, but is called on schedule
 (set by the user) and has no message to process. It should be used when you want
 your agent to perform some side effect and (optionally) to get some data from an 
-external service. I.e. check an email Inbox and emit the number of unread messages.
+external service. For example, to check an email Inbox and emit the number of unread messages.
 
 Everything else is exactly like in the `receive` method. The `check` method can
 emit messages, write logs and errors, and update memory.
 
-> ⚠️ Agents in ActiveWorkflow are state-full entities, but your agent
-> implementation (`receive` and `check` methods) should be completely state-less.
+> ⚠️ Agents in ActiveWorkflow are **state-full entities**, but your agent
+> implementation (`receive` and `check` methods) **should be completely state-less**.
 > All the _necessary_ "state" is passed in as parameters. Your agent
 > implementation should not store any data except in third party systems if that
 > is the intended behaviour of an agent (i.e. an ElasticSearch agent may store
@@ -293,7 +290,7 @@ Where:
 
 ## Example Agent
 
-We have an [example remote agent written in Python](https://github.com/automaticmode/aw_python_sample_agent) which you will hopefully find useful.
+We have an [example remote agent written in Python](https://github.com/automaticmode/aw_python_sample_agent) which you might hopefully find useful as a reference.
 
 ---
 
