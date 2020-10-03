@@ -9,13 +9,12 @@ it to perform the work.
 
 ## Deployment
 
-The freedom to implement remote agents using any technology stack you are
-comfortable with also has a cost. That of deploying and running the agents.
-Each agent has to expose a single endpoint. ActiveWorkflow **will not** restart
-or interfere with your agents' process (or container) in any way. We suggest
-that you use a supervisor of your choice (systemd?) or functionality provided
-by docker and it's orchestration solutions. We intend to create some guidelines
-and examples for the most common deployment scenarios, please stay tuned.
+The freedom to implement remote agents using any technology stack you wish also has a cost,
+which is that of deploying and running the agents. Each agent has to expose a single endpoint.
+ActiveWorkflow **will not** restart or interfere with your agents' process (or container)
+in any way. We suggest that you use a supervisor (e.g., systemd) of your choice or functionality
+provided by docker and its orchestration solutions. In the near future we intend to provide some
+guidelines and examples for the most common deployment scenarios, please stay tuned.
 
 To inform ActiveWorkflow about an agent you have to set an
 environment variable pointing to the URL of the agent:
