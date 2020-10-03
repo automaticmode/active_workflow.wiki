@@ -29,7 +29,7 @@ updated and the new API would be served with a different URL.
 
 ## Authorization
 
-The ActiveWorkflow API uses a [JsonWebToken](https://jwt.io/introduction/) based
+The ActiveWorkflow API uses a [JsonWebToken](https://jwt.io/introduction/)-based
 authorization mechanism. You can acquire an authorization token by connecting to
 the usual ActiveWorkflow web UI with you user email and password. You can then find
 it under `Account` in `Configure Services`.
