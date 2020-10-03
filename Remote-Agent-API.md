@@ -14,7 +14,7 @@ Table of Contents:
 
 ## Deployment
 
-The freedom to implement remote agents using any technology stack you wish also has a cost,
+The flexibility to implement remote agents using any technology stack you wish also has a cost,
 which is that of deploying and running the agents. Each agent has to expose a single endpoint.
 ActiveWorkflow **will not** restart or interfere with your agents' process (or container)
 in any way. We suggest that you use a supervisor (e.g., systemd) of your choice or functionality
@@ -41,7 +41,7 @@ REMOTE_AGENT_URL_2=https://otherhost:80/another_agent
 ## Protocol
 
 ActiveWorkflow talks to an agent using the HTTP protocol and all the contents (both
-request and response) are in JSON. Although all communication happens using a
+requests and responses) are in JSON. Although all communication happens using a
 single endpoint, an agent has to implement and handle three "methods". All
 requests have the following structure:
 
