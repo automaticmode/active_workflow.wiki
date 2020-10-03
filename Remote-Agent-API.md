@@ -5,9 +5,9 @@ You can create your own custom agents using ActiveWorkflow's Remote Agent API. "
 Table of Contents:
 * [Deployment](#deployment)
 * [Protocol](#protocol)
-  * [The `register` method](#register-method)
-  * [The `receive` method](#receive-method)
-  * [The `check` method](#check-method)
+  * [The `register` method](#the-register-method)
+  * [The `receive` method](#the-receive-method)
+  * [The `check` method](#the-check-method)
 * [Example Agent](#example-agent)
 
 ![Remote Agents diagram](https://raw.githubusercontent.com/automaticmode/active_workflow/master/docs/media/remote-agents-diagram.svg "Remote Agents")
@@ -42,8 +42,8 @@ REMOTE_AGENT_URL_2=https://otherhost:80/another_agent
 
 ActiveWorkflow talks to an agent using the HTTP protocol and all the contents (both
 requests and responses) are in JSON. Although all communication happens using a
-single endpoint, an agent has to implement and handle three "methods". All
-requests have the following structure:
+single endpoint, an agent has to implement and handle three "methods": `register`, `receive`, and `check`.
+All requests have the following structure:
 
 ```js
 {
@@ -70,7 +70,7 @@ Where `result` is a JSON object (key/value pairs).
 
 There are three methods an agent has to implement
 
-### `register` method
+### The `register` method
 
 This method is used by ActiveWorkflow to retrieve an agent's metadata.
 It is invoked once, when ActiveWorkflow starts.
@@ -112,7 +112,7 @@ Where:
 - `default_options`: the default options that a user can use as a starting
    point when configuring an agent; this is an object (key/value collection).
 
-### `receive` method
+### The `receive` method
 
 This is the method that ActiveWorkflow calls when an agent has to process a
 message. The contents of the message are in the `payload` field. Additionally
@@ -210,7 +210,7 @@ Where:
   object. In the example there are two messages emitted.
 
 
-### `check` method
+### The `check` method
 
 The `check` method is very much like the `receive` method, but is called on schedule
 (set by the user) and has no message to process. It should be used when you want
