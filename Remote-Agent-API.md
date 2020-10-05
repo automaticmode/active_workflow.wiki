@@ -10,7 +10,7 @@ Table of Contents:
   * [The `check` method](#the-check-method)
 * [Example Agent](#example-agent)
 
-![Remote Agents diagram](https://raw.githubusercontent.com/automaticmode/active_workflow/master/docs/media/remote-agents-diagram.svg "Remote Agents")
+![Remote Agents diagram](images/remote-agents-diagram.svg "Remote Agents")
 
 ## Deployment
 
