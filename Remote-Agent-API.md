@@ -14,7 +14,7 @@ Table of Contents:
 
 ## Deployment
 
-The flexibility to implement remote agents using any technology stack you wish also has a cost,
+The flexibility to implement remote agents using any technology stack also has a cost,
 which is that of deploying and running the agents. Each agent has to expose a single endpoint.
 ActiveWorkflow **will not** restart or interfere with your agents' process (or container)
 in any way. We suggest that you use a supervisor (e.g., systemd) of your choice, or functionality
