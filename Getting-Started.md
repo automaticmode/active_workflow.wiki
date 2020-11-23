@@ -1,5 +1,3 @@
-# Getting Started
-
 The purpose of this page is to help you try out ActiveWorkflow as easily and quickly as possible. If you find something confusing, ambiguous or have any ideas for improvement please let us know!
 
 ## Running ActiveWorkflow
