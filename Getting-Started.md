@@ -3,9 +3,42 @@ The purpose of this page is to help you try out ActiveWorkflow as easily and qui
 ## Running ActiveWorkflow
 
 Depending on what tools you are familiar with there are a few different ways to try out ActiveWorkflow:
-* [Running on Heroku](#Running-On-Heroku)
 * [Running Locally with Docker](#Running-Locally-With-Docker)
+* [Running Locally with Docker Compose](#Running-Locally-With-Docker-Compose)
 * [Running Locally without Docker](#Running-Locally-Without-Docker)
+* [Running on Heroku](#Running-On-Heroku)
+
+### Running Locally With Docker
+
+You can run ActiveWorkflow locally using Docker. To do so you need to have Docker installed. If you are on a Mac see [Install Docker Desktop on Mac](https://docs.docker.com/docker-for-mac/install/). On Linux please use your package manager, or follow this [docker installation guide](https://docs.docker.com/install/overview/). To run ActiveWorkflow locally with Docker simply run the following:
+
+```sh
+docker run -p 3000:3000 automaticmode/active_workflow
+```
+
+Once it starts you can login at `http://localhost:3000` with `admin`/`password`.
+
+### Running Locally With Docker Compose
+
+To install docker-compose please see [Install Docker Compose](https://docs.docker.com/compose/install/). 
+
+To run ActiveWorkflow (with a PostgreSQL database in a separate container) issue the following command inside the project directory:
+
+```sh
+docker-compose up
+```
+
+This starts a ActiveWorkflow instance locally at `http://localhost:3000` with the login credentials `admin` / `password`.
+
+You can stop containers by issuing:
+
+```sh
+docker-compose down
+```
+
+### Running Locally Without Docker
+
+To run ActiveWorkflow locally without Docker you would effectively follow very similar steps to running it locally for development. Thus, please see [Development](https://github.com/automaticmode/active_workflow/wiki/Development) for more information.
 
 ### Running on Heroku
 
@@ -17,28 +50,6 @@ An easy way to try out or to start using ActiveWorkflow is by deploying it to [H
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/automaticmode/active_workflow&env[SINGLE_DYNO]=1)
 
 Please note that while a free Heroku plan can be used to try out ActiveWorkflow, it wouldn't be sufficient for real use. The button above deploys ActiveWorkflow in a single-dyno mode that is good for demonstration or getting-started purposes (it is the only way to run ActiveWorkflow on Heroku's Free plan). For production use you should remove (or set to '0') a `SINGLE_DYNO` environment variable and in addition to the `web` dyno also start `scheduler` and `worker` dynos.
-
-### Running Locally With Docker
-
-You can run ActiveWorkflow using docker locally. To do so you need to have Docker and docker-compose installed. If you are on a Mac see [Install Docker Desktop on Mac](https://docs.docker.com/docker-for-mac/install/). On Linux please use your package manager, or follow this [docker installation guide](https://docs.docker.com/install/overview/). To install docker-compose please see [Install Docker Compose](https://docs.docker.com/compose/install/). 
-
-To run ActiveWorkflow (with a PostgreSQL database in a separate container) issue the following command inside the project directory:
-
-```sh
-docker-compose up
-```
-
-This starts a ActiveWorkflow instance locally at `http://localhost:3000` with the login credentials "admin" / "password".
-
-You can stop containers by issuing:
-
-```sh
-docker-compose down
-```
-
-### Running Locally Without Docker
-
-To run ActiveWorkflow locally without Docker you would effectively follow very similar steps to running it locally for development. Thus, please see [Development](https://github.com/automaticmode/active_workflow/wiki/Development) for more information.
 
 ## Using ActiveWorkflow
 
