@@ -18,6 +18,14 @@ docker run -p 3000:3000 automaticmode/active_workflow
 
 Once it starts you can login at `http://localhost:3000` with `admin`/`password`.
 
+If you want data persistence, you could use the following:
+
+```sh
+docker run -p 3000:3000 -v aw-data:/var/lib/postgresql/11/main automaticmode/active_workflow
+```
+
+The ActiveWorkflow image has a PostgreSQL database server included and runs all processes in one container. For production use we would still recommend using an external database and multiple containers to run web, scheduler, and worker respectively.
+
 ### Running Locally With Docker Compose
 
 To install docker-compose please see [Install Docker Compose](https://docs.docker.com/compose/install/). 
