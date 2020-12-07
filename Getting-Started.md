@@ -13,7 +13,7 @@ Depending on what tools you are familiar with there are a few different ways to 
 You can run ActiveWorkflow locally using Docker. To do so you need to have Docker installed. If you are on a Mac see [Install Docker Desktop on Mac](https://docs.docker.com/docker-for-mac/install/). On Linux please use your package manager, or follow this [docker installation guide](https://docs.docker.com/install/overview/). To run ActiveWorkflow locally with Docker simply run the following:
 
 ```sh
-docker run -p 3000:3000 automaticmode/active_workflow
+docker run -p 3000:3000 --rm automaticmode/active_workflow
 ```
 
 Once it starts you can login at `http://localhost:3000` with `admin`/`password`.
@@ -21,7 +21,7 @@ Once it starts you can login at `http://localhost:3000` with `admin`/`password`.
 If you want data persistence, you could use the following:
 
 ```sh
-docker run -p 3000:3000 -v aw-data:/var/lib/postgresql/11/main automaticmode/active_workflow
+docker run -p 3000:3000 --rm -v aw-data:/var/lib/postgresql/11/main automaticmode/active_workflow
 ```
 
 The ActiveWorkflow image has a PostgreSQL database server included and runs all processes in one container. For production use we would still recommend using an external database and multiple containers to run web, scheduler, and worker respectively.
