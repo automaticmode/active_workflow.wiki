@@ -9,6 +9,9 @@ data pipelines and other similar lower-level workflows. The basic concepts
 in ActiveWorkflow are **agents** and **workflows**. An overview of each
 follows below.
 
+* [Agents](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow#agents)
+* [Workflows](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow#workflows)
+
 ## Agents
 
 Agents are pieces of code that typically know how to perform a simple task.
