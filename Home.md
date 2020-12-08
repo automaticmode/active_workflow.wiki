@@ -5,6 +5,7 @@ ActiveWorkflow is an intelligent process and workflow automation platform that u
 For more information you will hopefully find the following pages helpful:
 
   - [Getting Started](https://github.com/automaticmode/active_workflow/wiki/Getting-Started)
+  - [Use Cases](https://github.com/automaticmode/active_workflow/wiki/Use-Cases)
   - [The Basics of ActiveWorkflow](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow)
   - [List of Built-In Agents](https://github.com/automaticmode/active_workflow/wiki/List-of-Built-In-Agents)
   - [The Remote Agent API - How to Create Your Own Custom Agents](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API)
