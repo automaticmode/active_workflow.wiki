@@ -65,6 +65,8 @@ Once you have ActiveWorkflow up and running you will want to create some agents 
 
 <img src="https://github.com/automaticmode/active_workflow/blob/master/media/AW_usage_diagram.svg" alt="ActiveWorkflow system overview diagram" />
 
+You can read more about the [Typical Use Cases](https://github.com/automaticmode/active_workflow/wiki/Use-Cases).
+
 ### Creating Agents
 
 There are currently three ways to create agents, listed below in order of ease:
