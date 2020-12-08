@@ -2,6 +2,10 @@
 
 Many ActiveWorkflow workflows usually (but not exclusively) fall into one or more of the three use cases below.
 
+* [Periodic Execution](#Periodic-Execution)
+* [Polling](#Polling)
+* [Event-Driven](#Event-Driven)
+
 ## Periodic Execution
 
 > You want to do something on a regular basis.
