@@ -1,6 +1,13 @@
 # The Basics of ActiveWorkflow
 
-ActiveWorkflow is a workflow and business process automation platform that uses software agents as building blocks to achieve its functionality. A key objective when using ActiveWorkflow is to automate and orchestrate activities that would typically require human time and involvement. Thus, think more along the lines of replacing manual checking of websites, APIs, emails, and calendars, but also data pipelines and other similar workflows. The basic concepts in ActiveWorkflow are **agents** and **workflows**. An overview of each follows below.
+ActiveWorkflow is a workflow automation platform that uses software agents
+as building blocks to achieve its functionality. A typical objective when
+using ActiveWorkflow is to automate activities that would otherwise require
+human time and involvement. Think along the lines of replacing manual checking
+of websites, emails, calendars, or querying of APIs, but also orchestrating
+data pipelines and other similar lower-level workflows. The basic concepts
+in ActiveWorkflow are **agents** and **workflows**. An overview of each
+follows below.
 
 ## Agents
 
@@ -38,7 +45,8 @@ the agent's "options", which are presented as a JSON document:
      srcset="https://github.com/automaticmode/active_workflow/blob/master/media/agent_edit_json_screenshot@2x.png"
      alt="Agent configuration with JSON">
 
-Each agent type has in-line documentation explaining its functionality and all its configuration options.
+Each agent type has in-line documentation explaining its functionality
+and all its configuration options.
 
 ## Workflows
 
@@ -53,7 +61,11 @@ also be exported and imported, so you can share automation solutions as a unit.
      srcset="https://github.com/automaticmode/active_workflow/blob/master/media/workflow_diagram_screenshot%402x.png"
      alt="ActiveWorkflow workflow diagram" />
 
-It is important to understand that workflows are similar to labels or tags. One or more agents can be associated with one or more workflows but are not exclusive to the workflow(s) they are associated with. While this may seem strange at first, it is a powerful feature of ActiveWorkflow as it allows agents to participate in multiple workflows and to act as links between them.
+It is important to understand that workflows are similar to labels or tags. One
+or more agents can be associated with one or more workflows but are not exclusive
+to the workflow(s) they are associated with. While this may seem strange at first,
+it is a powerful feature of ActiveWorkflow as it allows agents to participate
+in multiple workflows and to act as links between them.
 
 ---
 
