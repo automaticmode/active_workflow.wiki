@@ -17,7 +17,7 @@ Often you need to execute a piece of business logic periodically, for example to
 
 > You don't care about periodicity, you care about results.
 
-Polling is actively checking the status of an external resource in a synchronous way. Examples of polling are checking for a specific HTTP response code or calling an API to see if a specific resource has become available.
+Polling is frequently checking the status of an external resource in a synchronous way. Examples of polling are checking a URL for a specific HTTP response code or calling an API to see if a specific resource has become available.
 
 
 ## Event-Driven
