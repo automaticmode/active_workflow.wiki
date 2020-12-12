@@ -1,13 +1,12 @@
 ## ActiveWorkflow Documentation
 
-ActiveWorkflow is a workflow platform that uses uses **agents** and **workflows**
-as building blocks to achieve its functionality. A typical objective when using
-ActiveWorkflow is to group and execute functionality that would require either
-manual execution or ad-hoc pieces of code. Think along the lines of generating reports, checking
+ActiveWorkflow is a workflow platform that you would typically use in order to
+group and execute functionality that would require either manual execution
+or ad-hoc pieces of code. Think along the lines of generating reports, checking
 websites, fetching emails, querying of APIs, but also orchestrating data pipelines
 or other similar low-level workflows. Agents can be written in any language (Ruby,
-Python, Go, JavaScript, Java, etc). ActiveWorkflow can be used via its web UI or programmatically
-via API as a "headless" platform.
+Python, Go, JavaScript, Java, etc). ActiveWorkflow can be used via its web UI
+or programmatically via API as a "headless" platform.
 
 For more information please see the documentation below:
 
