@@ -13,7 +13,7 @@ Table of Contents:
   * [`GET /api/v1/agents/:agent_id/messages`](#get-apiv1agentsagent_idmessages)
   * [`GET /api/v1/messages/:message_id`](#get-apiv1messagesmessage_id)
   * [`GET /api/v1/workflows`](#get-apiv1workflows)
-  * [`GET /workflows/:workflow_id`](#get-workflowsworkflow_id)
+  * [`GET /api/v1/workflows/:workflow_id`](#get-apiv1workflowsworkflow_id)
 * [Errors](#Errors)
 
 ## Versioning
@@ -243,7 +243,7 @@ GET /api/v1/workflows
 ]
 ```
 
-### `GET /workflows/:workflow_id`
+### `GET /api/v1/workflows/:workflow_id`
 
 Get a workflow *with* a list of agents that participate in that workflow.
 
