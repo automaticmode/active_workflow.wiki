@@ -1,12 +1,17 @@
 The purpose of this page is to help you try out ActiveWorkflow as easily and quickly as possible. If you find something confusing, ambiguous or have any ideas for improvement please let us know!
 
+* [Running ActiveWorkflow](#Running-ActiveWorkflow)
+  * [Running Locally with Docker](#Running-Locally-With-Docker)
+  * [Running Locally with Docker Compose](#Running-Locally-With-Docker-Compose)
+  * [Running Locally without Docker](#Running-Locally-Without-Docker)
+  * [Running on Heroku](#Running-On-Heroku)
+* [Using ActiveWorkflow](#Using-ActiveWorkflow)
+  * [Creating Agents](#Creating-Agents)
+  * [Creating Workflows](#Creating-Workflows)
+
 ## Running ActiveWorkflow
 
-Depending on what tools you are familiar with there are a few different ways to try out ActiveWorkflow:
-* [Running Locally with Docker](#Running-Locally-With-Docker)
-* [Running Locally with Docker Compose](#Running-Locally-With-Docker-Compose)
-* [Running Locally without Docker](#Running-Locally-Without-Docker)
-* [Running on Heroku](#Running-On-Heroku)
+Depending on what tools you are familiar with there are a few different ways for you to try out ActiveWorkflow:
 
 ### Running Locally With Docker
 
@@ -59,21 +64,21 @@ An easy way to try out or to start using ActiveWorkflow is by deploying it to [H
 
 Please note that while a free Heroku plan can be used to try out ActiveWorkflow, it wouldn't be sufficient for real use. The button above deploys ActiveWorkflow in a single-dyno mode that is good for demonstration or getting-started purposes (it is the only way to run ActiveWorkflow on Heroku's Free plan). For production use you should remove (or set to '0') a `SINGLE_DYNO` environment variable and in addition to the `web` dyno also start `scheduler` and `worker` dynos.
 
-## Using ActiveWorkflow
+## 2. Using ActiveWorkflow
 
 Once you have ActiveWorkflow up and running you will want to create some agents and most probably to arrange them in one or more workflows. You can use ActiveWorkflow via its web interface and its REST API. This is illustrated in the example diagram below where a1-a6 are six agents and w1-w3 are three workflows these agents participate in.
 
 <img src="https://github.com/automaticmode/active_workflow/blob/master/media/AW_usage_diagram.svg" alt="ActiveWorkflow system overview diagram" />
 
-You can read more about the [Typical Use Cases](https://github.com/automaticmode/active_workflow/wiki/Use-Cases).
+You can read more about the [Typical Use Cases](https://github.com/automaticmode/active_workflow/wiki/Use-Cases) of ActiveWorkflow.
 
 ### Creating Agents
 
 There are currently three ways to create agents, listed below in order of ease:
 
 1. You can create a new instance of a built-in agent and configure it via the web interface following the agent's configuration options and inline documentation. With [30+ built-in agents](https://github.com/automaticmode/active_workflow/wiki/List-of-Built-In-Agents) you have the ability to address many common business workflows.
-2. If the functionality you wish to achieve isn't directly possible with any of the built-in agents then you can use the (built-in) JavaScript agent which let's you write custom JavaScript code that can send and receive messages.
-3. If none of the above offers you the flexibility or the functionality you wish to achieve, you can code and connect your own ActiveWorkflow agent. See [How to Create Your Own Custom Agents (with the Remote Agent API)](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API) to learn how to do this.
+2. If the functionality you wish to achieve isn't directly possible with any of the built-in agents then you can use the (built-in) JavaScript agent which lets you write custom JavaScript code that can send and receive messages.
+3. If none of the above offers you the flexibility or the functionality you wish to achieve, you can write your own ActiveWorkflow agent. See [How to Create Your Own Custom Agents (with the Remote Agent API)](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API) to learn how to do this.
 
 ### Creating Workflows
 
