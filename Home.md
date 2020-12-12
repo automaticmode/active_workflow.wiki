@@ -1,8 +1,15 @@
 ## ActiveWorkflow Documentation
 
-ActiveWorkflow is an intelligent process and workflow automation platform that uses software agents. The agents can be written in any language (Ruby, Python, Go, JavaScript, Java, etc.) and can act on schedule, or react to external triggers. ActiveWorkflow unsupervised agents can connect to APIs, process information, perform routine tasks, and enable you to automate internal or external workflows. ActiveWorkflow can be used via its UI or accessed via API as a "headless" automation platform.
+ActiveWorkflow is a workflow platform that uses uses **agents** and **workflows**
+as building blocks to achieve its functionality. A typical objective when using
+ActiveWorkflow is to group and execute functionality that would require either
+manual execution or ad-hoc pieces of code. Think along the lines of generating reports, checking
+websites, fetching emails, querying of APIs, but also orchestrating data pipelines
+or other similar low-level workflows. Agents can be written in any language (Ruby,
+Python, Go, JavaScript, Java, etc). ActiveWorkflow can be used via its web UI or programmatically
+via API as a "headless" platform.
 
-For more information you will hopefully find the following pages helpful:
+For more information please see the documentation below:
 
   - [Getting Started](https://github.com/automaticmode/active_workflow/wiki/Getting-Started)
   - [Use Cases](https://github.com/automaticmode/active_workflow/wiki/Use-Cases)
