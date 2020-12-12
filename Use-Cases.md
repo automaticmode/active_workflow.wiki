@@ -1,6 +1,6 @@
 # Typical Use Cases
 
-Many ActiveWorkflow workflows usually (but not exclusively) fall into one or more of the three use cases below.
+Many workflows usually (but not exclusively) fall into one or more of the three use cases below.
 
 * [Periodic Execution](#Periodic-Execution)
 * [Polling](#Polling)
