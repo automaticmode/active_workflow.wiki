@@ -1,6 +1,6 @@
 # Typical Use Cases
 
-Many workflows usually (but not always) fall into one or more of the three use cases below:
+Your workflows usually (but not always) will fall into one or more of the three use cases below:
 
 - **Periodic Execution**: [Group Business Logic for Periodic Execution](#Group-Business-Logic-for-Periodic-Execution)
 - **Polling**: [Poll Resources](#Poll-Resources)
