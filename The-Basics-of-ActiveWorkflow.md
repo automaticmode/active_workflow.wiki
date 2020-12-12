@@ -1,13 +1,13 @@
 # The Basics of ActiveWorkflow
 
-ActiveWorkflow is a workflow automation platform that uses software agents
-as building blocks to achieve its functionality. A typical objective when
-using ActiveWorkflow is to automate activities that would otherwise require
-human time and involvement. Think along the lines of replacing manual checking
-of websites, emails, calendars, or querying of APIs, but also orchestrating
-data pipelines and other similar lower-level workflows. The basic concepts
-in ActiveWorkflow are **agents** and **workflows**. An overview of each
-follows below.
+ActiveWorkflow uses **agents** and **workflows** as building blocks to achieve
+its functionality. A typical objective when using ActiveWorkflow is to group
+and automate functionality that would require either manual execution or
+ad-hoc pieces of code. Think along the lines of generating reports, checking
+websites, fetching emails, querying of APIs, but also orchestrating data pipelines
+or other similar lower-level workflows. For more information about typical uses, please check
+[Uses Cases](https://github.com/automaticmode/active_workflow/wiki/Use-Cases). For a description
+of what exactly agents and workflows please read below.
 
 * [Agents](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow#agents)
 * [Workflows](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow#workflows)
