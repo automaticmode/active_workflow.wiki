@@ -1,8 +1,8 @@
 ## ActiveWorkflow Documentation
 
-ActiveWorkflow is a workflow platform that you use in order to
-group and execute functionality that would typically require either manual execution
-or stitching ad-hoc pieces of code. Things such as generating reports, checking
+ActiveWorkflow is a workflow platform that you can use to group and execute
+functionality that would typically require either manual execution
+or stitching of ad-hoc pieces of code. Things such as generating reports, checking
 websites, fetching emails, querying of APIs, but also orchestrating data pipelines
 or other event-driven, low-level workflows. You can use ActiveWorkflow via its web UI
 or programmatically via its APIs, as a "headless" platform. You can write agents in
