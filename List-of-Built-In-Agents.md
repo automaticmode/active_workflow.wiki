@@ -69,7 +69,7 @@ These are agents that control the workflow and perform common and simple data pr
  	<td>Receives messages from other agents (or runs periodically), can merge the messages it receives with Liquid-interpolated payload, and sends the results as POST or GET requests to a specified URL.</td>
  </tr>
  <tr>
- 	<td><strong>De-duplication Agent</strong></td>
+ 	<td><strong>De-Duplication Agent</strong></td>
  	<td>Receives a stream of messages and re-emits each message if it is not a duplicate.</td>
  </tr>
  <tr>
@@ -136,10 +136,6 @@ These agents use third party services to provide functionality. They typically r
  	<td>Checks a Basecamp project for new messages.</td>
  </tr>
  <tr>
- 	<td><strong>Human Task Agent</strong></td>
- 	<td>It is used to create Human Intelligence Tasks on AWS Mechanical Turk.</td>
- </tr>
- <tr>
  	<td><strong>S3Agent</strong></td>
  	<td>It can watch a bucket for changes or emit a message for every file in that bucket. When receiving messages it writes the data into a file on S3.</td>
  </tr>
@@ -158,10 +154,6 @@ These agents use third party services to provide functionality. They typically r
  <tr>
  	<td><strong>Aftership Agent</strong></td>
  	<td>Allows you to track your shipments from Aftership and emit tracking status into messages.</td>
- </tr>
- <tr>
- 	<td><strong>Google&nbsp;Calendar&nbsp;Publish&nbsp;Agent</strong></td>
- 	<td>Creates events on your Google Calendar.</td>
  </tr>
  <tr>
  	<td><strong>Slack Agent</strong></td>
