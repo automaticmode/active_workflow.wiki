@@ -136,7 +136,7 @@ These agents use third party services to provide functionality. They typically r
  	<td>Checks a Basecamp project for new messages.</td>
  </tr>
  <tr>
- 	<td><strong>S3Agent</strong></td>
+ 	<td><strong>S3 Agent</strong></td>
  	<td>It can watch a bucket for changes or emit a message for every file in that bucket. When receiving messages it writes the data into a file on S3.</td>
  </tr>
  <tr>
