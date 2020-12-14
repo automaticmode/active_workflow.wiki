@@ -74,11 +74,11 @@ You can read more about the [Typical Use Cases](https://github.com/automaticmode
 
 ### Creating Agents
 
-There are currently three ways to create agents, listed below in order of ease:
+There are currently three ways to create agents:
 
-1. You can create a new instance of a built-in agent and configure it via the web interface following the agent's configuration options and inline documentation. With [30+ built-in agents](https://github.com/automaticmode/active_workflow/wiki/List-of-Built-In-Agents) you have the ability to address many common business workflows.
-2. If the functionality you wish to achieve isn't directly possible with any of the built-in agents then you can use the (built-in) JavaScript agent which lets you write custom JavaScript code that can send and receive messages.
-3. If none of the above offers you the flexibility or the functionality you wish to achieve, you can write your own ActiveWorkflow agent. See [How to Create Your Own Custom Agents (with the Remote Agent API)](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API) to learn how to do this.
+1. You can create a new instance of a built-in agent by following the agent's configuration options and inline documentation. With [30+ built-in agents](https://github.com/automaticmode/active_workflow/wiki/List-of-Built-In-Agents) you have the ability to address some common use cases, such as polling external services.
+2. If the functionality you are looking for isn't available from any of the built-in agents, you may use the built-in JavaScript agent, which executes JavaScript code that can send and receive messages while implementing your own business logic.
+3. Last but not least, to make the most out of the platform you are expected to write and connect your own ActiveWorkflow agents. See [How to Create Your Own Custom Agents (with the Remote Agent API)](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API) to learn how to do this.
 
 ### Creating Workflows
 
