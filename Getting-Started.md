@@ -11,7 +11,7 @@ The purpose of this page is to help you try out ActiveWorkflow as easily and qui
 
 ## Running ActiveWorkflow
 
-Depending on what tools you are familiar with there are a few different ways for you to try out ActiveWorkflow:
+Depending on what tools you are familiar with, there are a few different ways for you to try out ActiveWorkflow:
 
 ### Running Locally With Docker
 
