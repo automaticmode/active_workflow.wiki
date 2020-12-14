@@ -1,12 +1,12 @@
 ## ActiveWorkflow Documentation
 
-ActiveWorkflow is a workflow platform that you can use to group and execute
-functionality that would typically require either manual execution
-or stitching of ad-hoc pieces of code. Things such as generating reports, checking
-websites, fetching emails, querying of APIs, but also orchestrating data pipelines
-or other event-driven, low-level workflows. You can use ActiveWorkflow via its web UI
-or programmatically via its APIs, as a "headless" platform. You can write agents in
-any programming language (Ruby, Python, Go, JavaScript, Java, etc).
+ActiveWorkflow is a workflow platform that works alongside your existing technology stack (e.g., your Rails or Django app) to give you an easy and structured way to:
+
+* **Group business logic for periodic execution**; e.g., to generate and distribute a weekly PDF report.
+* **Poll resources**; e.g, to check if a file has become available on S3 or on an FTP server.
+* **Orchestrate event-driven functionality**; e.g., to trigger a customised email campaign in response to a pattern of user behaviour.
+
+You do the above by creating, scheduling, and monitoring workflows of agents, which are self-contained services (or microservices) that can be written in the programming language(s) of your choice. The underlying platform gives you a simple way to connect agents together, extensive logging, state management, and serves as a foundation for scalability and reliability. You can use ActiveWorkflow via its web UI and programmatically via its APIs, as a "headless" platform.
 
 For more information please see the documentation below:
 
