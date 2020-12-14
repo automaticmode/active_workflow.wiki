@@ -29,7 +29,7 @@ If you want data persistence, you could use the following:
 docker run -p 3000:3000 --rm -v aw-data:/var/lib/postgresql/11/main automaticmode/active_workflow
 ```
 
-The ActiveWorkflow image has a PostgreSQL database server included and runs all processes in one container. For production use we would still recommend using an external database and multiple containers to run web, scheduler, and worker respectively.
+The ActiveWorkflow image has a PostgreSQL database server included and runs all processes in one container. For production use we would still recommend using an external database and multiple containers to run web, scheduler, and worker respectively. For more information on this see [Deployment Using Docker](https://github.com/automaticmode/active_workflow/wiki/Deployment#using-docker)
 
 ### Running Locally With Docker Compose
 
