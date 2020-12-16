@@ -25,7 +25,7 @@ is what allows a group of agents to coordinate themselves and transform a
 collection of simple tasks into sophisticated and complex behaviour.
 
 Some agents are self-contained, like the Trigger Agent that watches for
-specific values in the messages it receives. Others depend on complex third
+specific values in the messages it receives. Others depend on third
 party services, like the aforementioned Twilio Agent.
 
 Agents perform actions either on schedule or when they receive a message. There
