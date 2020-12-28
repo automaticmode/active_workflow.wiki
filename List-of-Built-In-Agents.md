@@ -14,7 +14,7 @@ These are agents that connect your workflows to the outside world. Some of them 
  	<td>Creates messages by receiving webhooks from any source. You can use this agent to expose URLs that when called they could trigger one or more workflows.</td>
  </tr>
  <tr>
- 	<td><strong>Data&nbsp;Output&nbsp;Agent</strong>
+ 	<td><strong>Data&nbsp;Output&nbsp;Agent</strong></td>
  	<td>Outputs messages it receives as RSS or JSON feeds. You can use it to create public or private RSS or JSON feeds of ActiveWorkflow data.</td>
  </tr>
  <tr>
