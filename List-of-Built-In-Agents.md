@@ -6,7 +6,7 @@ To write your own custom agents see [How to Create Your Own Custom Agents using 
 
 ## Input/Output Agents
 
-These are agents that connect your workflows to the outside world. Some of them can be used to interface with third party services when a dedicated agent is not (yet) available.
+These are agents that connect your workflows to the outside world.
 
 <table>
  <tr>
