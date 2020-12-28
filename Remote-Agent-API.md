@@ -8,7 +8,7 @@ Table of Contents:
   * [The `register` method](#the-register-method)
   * [The `receive` method](#the-receive-method)
   * [The `check` method](#the-check-method)
-* [Example Agent](#example-agent)
+* [Example Agents](#example-agent)
 
 ![Remote Agents diagram](images/remote-agents-diagram.svg "Remote Agents")
 
@@ -288,9 +288,9 @@ Where:
 - `messages`: optional, an array of message payloads; each payload must be an
   object. In the example there are two messages emitted.
 
-## Example Agent
+## Example Agents
 
-We have an [example remote agent written in Python](https://github.com/automaticmode/aw_python_sample_agent) which you might hopefully find useful as a reference.
+Please see the [Examples of Custom Agents](https://github.com/automaticmode/active_workflow/wiki/Examples-of-Custom-Agents) page, which you will hopefully find useful as a reference or as a starting point for making your own agents.
 
 ---
 
