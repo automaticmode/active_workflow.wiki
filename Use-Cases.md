@@ -8,7 +8,7 @@ Your workflows usually (but not always) will fall into one or more of the three 
 
 ## Group Business Logic for Periodic Execution
 
-> You want to do a piece of work on a regular basis.
+> You want to perform a complex piece of work on a regular basis.
 
 Often you need to execute a piece of business logic periodically, for example to generate a monthly report with data drawn from multiple data sources. With ActiveWorkflow you can orchestrate scalable execution of multiple pieces of business logic, while getting error handling, agent-level retry functionality, and execution history.
 
