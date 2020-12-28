@@ -1,6 +1,6 @@
 # Examples of Custom Agents
 
-Below you will find examples of custom ActiveWorkflow agents:
+Below you will find examples of custom ActiveWorkflow agents.
 
 Python:
 * [A simple ActiveWorkflow agent in Python](https://github.com/automaticmode/aw_python_sample_agent) by Automatic Mode Labs.
