@@ -15,6 +15,6 @@ For more information please see the documentation below:
   - [The Basics of ActiveWorkflow](https://github.com/automaticmode/active_workflow/wiki/The-Basics-of-ActiveWorkflow)
   - [List of Built-In Agents](https://github.com/automaticmode/active_workflow/wiki/List-of-Built-In-Agents)
   - [The Remote Agent API - How to Develop Your Own Agents](https://github.com/automaticmode/active_workflow/wiki/Remote-Agent-API)
-  - [Examples of Custom Agents](https://github.com/automaticmode/active_workflow/wiki/Examples-of-Custom-Agents)
+  - [Examples of Custom Agents](https://github.com/automaticmode/active_workflow/wiki/examples-of-custom-agents)
   - [The REST API - How to Query and Control Your Agents and Workflows Programmatically](https://github.com/automaticmode/active_workflow/wiki/REST-API)
   - [Deployment](https://github.com/automaticmode/active_workflow/wiki/Deployment)
