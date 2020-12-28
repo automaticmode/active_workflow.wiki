@@ -8,7 +8,7 @@ Table of Contents:
   * [The `register` method](#the-register-method)
   * [The `receive` method](#the-receive-method)
   * [The `check` method](#the-check-method)
-* [Example Agents](#example-agent)
+* [Example Agents](#example-agents)
 
 ![Remote Agents diagram](images/remote-agents-diagram.svg "Remote Agents")
 
