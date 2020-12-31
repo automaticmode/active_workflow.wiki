@@ -1,5 +1,10 @@
 ## ActiveWorkflow Documentation
 
+### **You can now find the documentation at [https://docs.activeworkflow.org/](https://docs.activeworkflow.org/)**
+*Please refer to the documentation site above; the documentation on this wiki will be phased out within Q1 2021.*
+
+---
+
 ActiveWorkflow is a workflow platform that works alongside your existing technology stack (e.g., your Rails or Django app) to give you an easy and structured way to:
 
 * **Group business logic for periodic execution**—for example, to generate and distribute a weekly PDF report.
