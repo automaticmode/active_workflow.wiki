@@ -33,7 +33,7 @@ export DATABASE_URL=postgres://mydbusername:password@localhost:5432/dbname
 Before running ActiveWorkflow you have to prepare the database with:
 
 ```sh
-#bundle exec rake db:create # Optionally create database if you haven't created it in advance
+#bundle exec rake db:create   # Optional, if the database doesn't exit.
 bundle exec rake db:migrate
 bundle exec rake db:seed
 ```
